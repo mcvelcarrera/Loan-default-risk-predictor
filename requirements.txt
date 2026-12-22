@@ -1,0 +1,13 @@
+# The results of notebook 03 (and of the reports) were produced in Google Colab.
+# Other library versions can change the Random Forest and XGBoost results slightly.
+pandas
+numpy
+scipy
+matplotlib
+seaborn
+scikit-learn
+xgboost
+imbalanced-learn
+factor_analyzer
+scikit-fuzzy
+jupyterlab
